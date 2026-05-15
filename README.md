@@ -1,52 +1,59 @@
 # 👋 Hi, I'm Dharmil Gandhi
 
-🎓 MS in Business Analytics @ Syracuse University  
-🔁 Completed 1 year in Applied Data Science before transitioning  
-🧠 Psychology graduate from the Netherlands turned data-driven problem solver  
-💼 Focused on blending **AI, NLP, and finance** to build real-world solutions  
+🎓 MS Business Analytics, Syracuse University (GPA 3.9) | Beta Gamma Sigma
+🧠 Psychology graduate turned data scientist and AI engineer
+🤖 Currently building multi-agent AI systems with LangChain and LangGraph
+💼 Open to full-time roles in data science, AI engineering, and analytics
 
 ---
 
 ## 🚀 Featured Projects
 
-- 🧠 **Bitcoin Flash Crash Prediction**  
-  Designed deep learning models (LSTM, BiLSTM, TCN) to detect rare cryptocurrency flash crashes using Reddit sentiment (VADER + FinBERT) and BTC price data.  
-  Addressed extreme class imbalance, used custom sequence framing, and tuned performance with precision, recall, F1, and ROC-AUC metrics.  
-  `Python` `LSTM` `Time Series` `Sentiment Analysis` `FinBERT` `Imbalanced Classification`
+- 🤖 **Kairos — Multi-Agent AI System** *(Active)*
+  Building a modular multi-agent system where specialized agents coordinate
+  through LangChain and LangGraph to automate complex workflows end to end.
+  Implements RAG with vector databases (Pinecone, ChromaDB), NLP pipelines,
+  and agent state management for production-ready AI automation.
+  `Python` `LangChain` `LangGraph` `RAG` `NLP` `ChromaDB` `Pinecone`
 
-- 🏡 **House Price Prediction (R)**  
-  Used regression and tree-based models to predict housing prices.  
-  Compared model accuracy and interpretability using RMSE, MAE, and regression trees.  
-  `R` `rpart` `Regression` `Model Evaluation`
+- 🧠 **Bitcoin Flash Crash Prediction**
+  Designed deep learning models (LSTM, BiLSTM, TCN) to detect rare
+  cryptocurrency flash crashes using Reddit sentiment (VADER + FinBERT)
+  and BTC price data. Addressed extreme class imbalance, used custom
+  sequence framing, and tuned performance with precision, recall, F1,
+  and ROC-AUC metrics.
+  `Python` `LSTM` `Time Series` `Sentiment Analysis` `FinBERT`
 
-- 🚗 **SQL Dropoff Analytics (Mock App)**  
-  Designed and normalized a relational database (3NF) to analyze H1B & PERM certification drop-offs by employers.  
-  Built SQL queries and mock app screens using PowerApps and Canva to create an interactive dashboard experience.  
-  `SQL` `Database Design` `3NF` `Entity-Relationship Modeling` `PowerApps`
+- 🚗 **Deep Learning Drowsiness Detection**
+  Trained deep learning models for real-time driver drowsiness detection
+  achieving 98% eye-state classification accuracy using image-based
+  feature extraction with TensorFlow and PyTorch.
+  `Python` `TensorFlow` `PyTorch` `Deep Learning` `Computer Vision`
 
-- 📈 **Financial Portfolio Optimization (R)**  
-  Calculated monthly HPRs, Sharpe ratios, excess returns, alpha & beta using real stock and ETF data.  
-  Modeled and visualized performance of portfolios using `tidyquant` and regression models.  
-  `R` `tidyquant` `Portfolio Analytics` `Finance` `Sharpe Ratio`
+- 🗄️ **SQL Dropoff Analytics (Mock App)**
+  Designed and normalized a relational database (3NF) to analyze H1B
+  and PERM certification drop-offs by employers. Built SQL queries and
+  mock app screens using PowerApps and Canva.
+  `SQL` `Database Design` `3NF` `PowerApps`
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Languages & Tools:**  
-`Python` `R` `SQL` `Git` `Markdown` `Tableau` `Excel` `PowerApps`
+**Languages & Tools:**
+`Python` `R` `SQL` `SAS` `Git` `Streamlit` `Tableau` `Power BI` `Excel`
 
-**Libraries & Frameworks:**  
-`Pandas` `NumPy` `scikit-learn` `TensorFlow` `Keras` `Tidyverse` `rpart` `tidyquant` `ggplot2`
+**Libraries & Frameworks:**
+`LangChain` `LangGraph` `Pandas` `NumPy` `scikit-learn` `TensorFlow`
+`PyTorch` `HuggingFace` `OpenAI API` `Keras`
 
-**Focus Areas:**  
-`Machine Learning` `Natural Language Processing` `Time Series Forecasting`  
-`Data Visualization` `Financial Modeling` `Database Design` `Sentiment Analysis`
+**Focus Areas:**
+`Multi-Agent AI` `RAG` `NLP` `Machine Learning` `Deep Learning`
+`ETL Pipelines` `Data Visualization` `Process Automation`
 
 ---
 
 ## 📫 Let's Connect
-
-📍 Syracuse, NY  
-💼 [LinkedIn](https://www.linkedin.com/in/dharmil-gandhi-548901148)  
-🧠 Always learning. Always building.
+📍 Syracuse, NY
+💼 [LinkedIn](https://www.linkedin.com/in/dharmilmgandhi)
+🤖 Always building. Always shipping.
