@@ -1,9 +1,8 @@
 # 👋 Hi, I'm Dharmil Gandhi
 
-🎓 MS Business Analytics, Syracuse University (GPA 3.9) | Beta Gamma Sigma
-🧠 Psychology graduate turned data scientist and AI engineer
+🎓 MS Business Analytics, Syracuse University (GPA 3.97) | Beta Gamma Sigma
+🧠 Psychology graduate turned Financial Analyst
 🤖 Currently building multi-agent AI systems with LangChain and LangGraph
-💼 Open to full-time roles in data science, AI engineering, and analytics
 
 ---
 
@@ -55,5 +54,5 @@
 
 ## 📫 Let's Connect
 📍 Syracuse, NY
-💼 [LinkedIn](https://www.linkedin.com/in/dharmilmgandhi)
+💼 [LinkedIn](https://www.linkedin.com/in/dharmilgandhi29/)
 🤖 Always building. Always shipping.
